@@ -1,0 +1,602 @@
+================================================================================
+FEATURE ANALYSIS REPORT
+================================================================================
+
+Total Features: 64
+Total Records: 336,749
+Label Column: Label
+
+--------------------------------------------------------------------------------
+CLASS DISTRIBUTION
+--------------------------------------------------------------------------------
+  Phishing: 175,806 (52.21%)
+  Legitimate: 160,943 (47.79%)
+
+================================================================================
+URL FEATURES (21 features)
+================================================================================
+
+Feature: URL
+  Data Type: object
+  Missing Values: 0
+  Unique Values: 336749
+
+Feature: LengthOfURL
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 187
+  Min: 14
+  Max: 200
+  Mean: 39.4428
+  Std: 27.3835
+
+Feature: URLComplexity
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 473
+  Min: 3.875
+  Max: 69.0
+  Mean: 10.2663
+  Std: 8.1990
+
+Feature: DomainLengthOfURL
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 97
+  Min: 4
+  Max: 123
+  Mean: 21.5067
+  Std: 10.1348
+
+Feature: TLDLength
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 14
+  Min: 0
+  Max: 13
+  Mean: 2.8714
+  Std: 0.9453
+
+Feature: LetterCntInURL
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 155
+  Min: 0
+  Max: 156
+  Mean: 23.1940
+  Std: 21.4385
+
+Feature: URLLetterRatio
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 746
+  Min: 0.0
+  Max: 0.912
+  Mean: 0.5456
+  Std: 0.1304
+
+Feature: DigitCntInURL
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 119
+  Min: 0
+  Max: 139
+  Mean: 2.9663
+  Std: 6.6295
+
+Feature: URLDigitRatio
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 631
+  Min: 0.0
+  Max: 0.743
+  Mean: 0.0509
+  Std: 0.1054
+
+Feature: EqualCharCntInURL
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 13
+  Min: 0
+  Max: 13
+  Mean: 0.0912
+  Std: 0.5273
+
+Feature: QuesMarkCntInURL
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 7
+  Min: 0
+  Max: 7
+  Mean: 0.0405
+  Std: 0.2027
+
+Feature: AmpCharCntInURL
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 23
+  Min: 0
+  Max: 39
+  Mean: 0.0082
+  Std: 0.2651
+
+Feature: OtherSpclCharCntInURL
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 43
+  Min: 0
+  Max: 50
+  Mean: 3.0552
+  Std: 3.0312
+
+Feature: URLOtherSpclCharRatio
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 269
+  Min: 0.0
+  Max: 0.514
+  Mean: 0.0736
+  Std: 0.0406
+
+Feature: HavingPath
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 5
+  Min: 0
+  Max: 4
+  Mean: 0.4562
+  Std: 0.5138
+
+Feature: PathLength
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 180
+  Min: 0
+  Max: 179
+  Mean: 8.3845
+  Std: 21.1087
+
+Feature: HavingQuery
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 71
+  Min: 0
+  Max: 123
+  Mean: 0.0729
+  Std: 1.1700
+
+Feature: HavingFragment
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 75
+  Min: 0
+  Max: 143
+  Mean: 0.0519
+  Std: 1.2370
+
+Feature: HavingAnchor
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.1944
+  Std: 0.3957
+
+Feature: LongestLineLength
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 61162
+  Min: 22
+  Max: 35839989
+  Mean: 26525.8808
+  Std: 166173.7759
+
+Feature: IsURLRedirects
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.0412
+  Std: 0.1988
+
+================================================================================
+DOMAIN FEATURES (5 features)
+================================================================================
+
+Feature: Domain
+  Data Type: object
+  Missing Values: 0
+  Unique Values: 275394
+
+Feature: IsDomainIP
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.0513
+  Std: 0.2206
+
+Feature: TLD
+  Data Type: object
+  Missing Values: 2
+  Unique Values: 3865
+
+Feature: NumberOfSubdomains
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 11
+  Min: 0
+  Max: 12
+  Mean: 1.0756
+  Std: 0.6041
+
+Feature: HasDescription
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.6915
+  Std: 0.4619
+
+================================================================================
+CONTENT FEATURES (11 features)
+================================================================================
+
+Feature: HasTitle
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.8079
+  Std: 0.3939
+
+Feature: HasFavicon
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.6468
+  Std: 0.4780
+
+Feature: HasPopup
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.0038
+  Std: 0.0616
+
+Feature: HasIFrame
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.0307
+  Std: 0.1726
+
+Feature: IsFormSubmitExternal
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.0191
+  Std: 0.1368
+
+Feature: CntImages
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 863
+  Min: 0
+  Max: 8467
+  Mean: 14.1643
+  Std: 55.2161
+
+Feature: CntFilesCSS
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 343
+  Min: 0
+  Max: 2805
+  Mean: 5.6756
+  Std: 16.3981
+
+Feature: CntFilesJS
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 249
+  Min: 0
+  Max: 8802
+  Mean: 8.1705
+  Std: 22.5844
+
+Feature: CntSelfHRef
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 1119
+  Min: 0
+  Max: 24455
+  Mean: 32.2665
+  Std: 107.9239
+
+Feature: CntPopup
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 541
+  Min: 0
+  Max: 5154
+  Mean: 2.1295
+  Std: 24.0201
+
+Feature: CntIFrame
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 104
+  Min: 0
+  Max: 1602
+  Mean: 1.2480
+  Std: 4.8936
+
+================================================================================
+SECURITY FEATURES (4 features)
+================================================================================
+
+Feature: HasSSL
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.8489
+  Std: 0.3582
+
+Feature: HasRobotsBlocked
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.6373
+  Std: 0.4808
+
+Feature: IsResponsive
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.7427
+  Std: 0.4372
+
+Feature: IsSelfRedirects
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.5549
+  Std: 0.4970
+
+================================================================================
+COMPLEXITY FEATURES (6 features)
+================================================================================
+
+Feature: CharacterComplexity
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 188
+  Min: 0.005181347
+  Max: 0.166666667
+  Mean: 0.0443
+  Std: 0.0195
+
+Feature: ShannonEntropy
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 44771
+  Min: 2.606238929
+  Max: 5.91208233
+  Mean: 3.9794
+  Std: 0.4336
+
+Feature: FractalDimension
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 29
+  Min: 0.6
+  Max: 1.0
+  Mean: 0.9610
+  Std: 0.0889
+
+Feature: KolmogorovComplexity
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 2319
+  Min: 0.338461538
+  Max: 1.615384615
+  Mean: 1.2550
+  Std: 0.1273
+
+Feature: HexPatternCnt
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 24
+  Min: 0
+  Max: 40
+  Mean: 0.4420
+  Std: 1.1991
+
+Feature: Base64PatternCnt
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 21
+  Min: 1
+  Max: 22
+  Mean: 2.5286
+  Std: 1.3980
+
+================================================================================
+OTHER FEATURES (17 features)
+================================================================================
+
+Feature: NumberOfHashtags
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 14
+  Min: 0
+  Max: 40
+  Mean: 0.0702
+  Std: 0.4326
+
+Feature: IsUnreachable
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.0659
+  Std: 0.2481
+
+Feature: LineOfCode
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 9726
+  Min: 2
+  Max: 442666
+  Mean: 900.9501
+  Std: 3465.2682
+
+Feature: HasSocialMediaPage
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.8161
+  Std: 0.3874
+
+Feature: HasSubmitButton
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.6853
+  Std: 0.4644
+
+Feature: HasHiddenFields
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.0611
+  Std: 0.2395
+
+Feature: HasPasswordFields
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.0167
+  Std: 0.1280
+
+Feature: HasBankingKey
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.1248
+  Std: 0.3305
+
+Feature: HasPaymentKey
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.2050
+  Std: 0.4037
+
+Feature: HasCryptoKey
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.0466
+  Std: 0.2108
+
+Feature: HasCopyrightInfoKey 
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 2
+  Min: 0
+  Max: 1
+  Mean: 0.2332
+  Std: 0.4228
+
+Feature: CntEmptyRef
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 660
+  Min: 0
+  Max: 4887
+  Mean: 4.4573
+  Std: 33.1857
+
+Feature: CntExternalRef
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 1026
+  Min: 0
+  Max: 39780
+  Mean: 27.3640
+  Std: 123.9244
+
+Feature: UniqueFeatureCnt
+  Data Type: int64
+  Missing Values: 0
+  Unique Values: 11
+  Min: 0
+  Max: 10
+  Mean: 2.7983
+  Std: 3.8646
+
+Feature: WAPLegitimate
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 324273
+  Min: 0.010098735
+  Max: 0.099978197
+  Mean: 0.0600
+  Std: 0.0147
+
+Feature: WAPPhishing
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 322112
+  Min: 0.019324532
+  Max: 0.067958242
+  Mean: 0.0432
+  Std: 0.0054
+
+Feature: LikelinessIndex
+  Data Type: float64
+  Missing Values: 0
+  Unique Values: 2190
+  Min: 0.2018
+  Max: 1.0
+  Mean: 0.6628
+  Std: 0.1676
+

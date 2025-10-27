@@ -1,0 +1,139 @@
+# Phishing Detection Project Configuration
+
+# Project Information
+project:
+  name: "Phishing Detection"
+  version: "1.0.0"
+  random_seed: 42
+
+# Global Paths
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  models: "models"
+  reports: "reports"
+  logs: "logs"
+
+# Script 01: Download Data
+download_data:
+  dataset_url: "https://data.mendeley.com/public-files/datasets/m2479kmybx/files/25dd436e-2bb6-4199-ae1c-2ff9af5d9321/file_downloaded"
+  output_dir: "data/raw"
+  output_filename: "stealthphisher_dataset.csv"
+  
+  # Expected dataset statistics (for verification)
+  expected_total_records: 336749
+  expected_legitimate_count: 160943
+  expected_phishing_count: 175806
+
+# Script 02: Preprocess Data
+preprocess_data:
+  input_file: "data/raw/stealthphisher_dataset.csv"
+  output_dir: "data/processed"
+  
+  # Feature analysis output
+  feature_report: "reports/feature_analysis.txt"
+  
+  # Sampling for development/testing
+  use_sample: true           # Set to false for full dataset
+  sample_percent: 1.0       # Use 10% of data (0.01 = 1%, 0.10 = 10%, 1.0 = 100%)
+  stratify: true             # Maintain class balance in sample
+  
+  # Data splits
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  
+  # Output files
+  output_train: "train.csv"
+  output_val: "val.csv"
+  output_test: "test.csv"
+  
+  random_seed: 42
+
+# Script 03a: Train Logistic Regression
+train_logistic_regression:
+  input_train: "data/processed/train.csv"
+  input_val: "data/processed/val.csv"
+  
+  # Model output
+  output_dir: "models/logistic_regression"
+  model_filename: "logistic_regression_model.joblib"
+  scaler_filename: "scaler.joblib"
+  
+  # Metrics output
+  metrics_dir: "reports/metrics"
+  metrics_filename: "logistic_regression_metrics.json"
+  
+  # Model hyperparameters
+  C: 1.0                     # Regularization strength (lower = more regularization)
+  max_iter: 1000             # Maximum iterations
+  solver: "lbfgs"            # Algorithm to use
+  random_state: 42
+
+# Script 03b: Train SVM
+train_svm:
+  input_train: "data/processed/train.csv"
+  input_val: "data/processed/val.csv"
+  
+  # Model output
+  output_dir: "models/svm"
+  model_filename: "svm_model.joblib"
+  scaler_filename: "scaler.joblib"
+  
+  # Metrics output
+  metrics_dir: "reports/metrics"
+  metrics_filename: "svm_metrics.json"
+  
+  # Model hyperparameters
+  C: 1.0                     # Regularization parameter
+  kernel: "rbf"              # Kernel type: 'linear', 'poly', 'rbf', 'sigmoid'
+  gamma: "scale"             # Kernel coefficient
+  random_state: 42
+
+# Script 03c: Train Deep Learning
+train_deep_learning:
+  input_train: "data/processed/train.csv"
+  input_val: "data/processed/val.csv"
+  
+  # Model output
+  output_dir: "models/dl"
+  model_filename: "dl_model.pth"
+  scaler_filename: "scaler.joblib"
+  
+  # Metrics output
+  metrics_dir: "reports/metrics"
+  metrics_filename: "dl_metrics.json"
+  
+  # Training history (for visualizations)
+  history_filename: "dl_training_history.csv"
+  
+  # Model architecture
+  hidden_layers: [128, 64, 32]   # Number of neurons in each hidden layer
+  dropout_rate: 0.3              # Dropout probability
+  
+  # Training hyperparameters
+  learning_rate: 0.001
+  batch_size: 64
+  epochs: 50
+  early_stopping_patience: 10    # Stop if no improvement for N epochs
+  
+  random_state: 42
+
+# Script 04: Compare Models and Generate Visualizations
+compare_models:
+  # Input metrics
+  lr_metrics: "reports/metrics/logistic_regression_metrics.json"
+  svm_metrics: "reports/metrics/svm_metrics.json"
+  dl_metrics: "reports/metrics/dl_metrics.json"
+  dl_history: "reports/metrics/dl_training_history.csv"
+  
+  # Output files
+  comparison_csv: "reports/metrics/model_comparison.csv"
+  output_figures_dir: "reports/figures"
+  
+  # Figures to generate
+  figures:
+    - "model_comparison_metrics.png"
+    - "confusion_matrices.png"
+    - "dl_learning_curves.png"
+    - "roc_comparison.png"

@@ -1,0 +1,52 @@
+{
+  "model": "Deep Learning",
+  "train_time_seconds": 114.85181093215942,
+  "total_epochs": 33,
+  "train_metrics": {
+    "accuracy": 0.9991642733208045,
+    "precision": 0.999276687390792,
+    "recall": 0.9991224078528246,
+    "f1": 0.9991995416664974,
+    "roc_auc": 0.9999904324189431
+  },
+  "val_metrics": {
+    "accuracy": 0.9990695464533882,
+    "precision": 0.9993550345246225,
+    "recall": 0.9988623867126768,
+    "f1": 0.9991086498890553,
+    "roc_auc": 0.9999636243651252
+  },
+  "confusion_matrix": {
+    "true_negatives": 24125,
+    "false_positives": 17,
+    "false_negatives": 30,
+    "true_positives": 26341
+  },
+  "per_class_metrics": {
+    "class_0_legitimate": {
+      "precision": 0.9987580211136411,
+      "recall": 0.9992958329881534,
+      "f1": 0.9990268546700624
+    },
+    "class_1_phishing": {
+      "precision": 0.9993550345246225,
+      "recall": 0.9988623867126768,
+      "f1": 0.9991086498890553
+    }
+  },
+  "architecture": {
+    "hidden_layers": [
+      128,
+      64,
+      32
+    ],
+    "dropout_rate": 0.3
+  },
+  "hyperparameters": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epochs": 50,
+    "early_stopping_patience": 10,
+    "random_state": 42
+  }
+}

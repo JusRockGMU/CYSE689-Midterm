@@ -1,0 +1,21 @@
+# Python/venv
+phish-env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.ipynb_checkpoints/
+
+# Data artifacts
+data/raw/
+logs/
+*.log
+
+# Models (large artifacts)
+models/
+
+# OS/editor
+.DS_Store
+.env

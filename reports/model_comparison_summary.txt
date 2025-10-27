@@ -1,0 +1,34 @@
+======================================================================
+MODEL COMPARISON SUMMARY
+======================================================================
+
+BEST MODEL PER METRIC:
+----------------------------------------------------------------------
+  Accuracy            : Deep Learning             (0.9991)
+  Precision           : SVM                       (0.9998)
+  Recall              : Deep Learning             (0.9989)
+  F1 Score            : Deep Learning             (0.9991)
+  ROC AUC             : Deep Learning             (1.0000)
+
+TRAINING TIME:
+----------------------------------------------------------------------
+  Logistic Regression      : 2.33 seconds
+  SVM                      : 768.16 seconds
+  Deep Learning            : 114.85 seconds
+
+FALSE POSITIVES/NEGATIVES:
+----------------------------------------------------------------------
+  Logistic Regression      : FP=20, FN=84
+  SVM                      : FP=4, FN=99
+  Deep Learning            : FP=17, FN=30
+
+KEY FINDINGS:
+----------------------------------------------------------------------
+  • All models achieve >99.6% accuracy
+  • Accuracy range: 0.11% (very similar performance)
+  • Deep Learning has fewest false negatives (30)
+  • Logistic Regression is fastest (2.33s)
+  • SVM uses only 3322 support vectors (3.5% of data)
+  • Deep Learning stopped early at epoch 33/50
+
+======================================================================
